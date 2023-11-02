@@ -1,7 +1,7 @@
 This section details out how to use knowledge you've gained from this tool in software like Sunshine, Moonlight, OBS
 Studio, and many more.
 
-### Updating Encoder Settings in Sunshine
+# Updating Encoder Settings in Sunshine
 
 We'll first be discussing how to change encoder settings in Sunshine. Bitrate settings will not be something you can set
 in Sunshine, but will be something you can change in your Moonlight app on your computer or other streaming device.
@@ -40,7 +40,7 @@ stream at potentially higher framerates, or framerates with higher 1% lows than 
 higher than 4K@90 with default settings in Sunshine and Nvidia's GameStreaming service, but with the findings from this
 tool, is able to get stable 4K@120).
 
-### Applying Bitrate Knowledge in Moonlight App
+# Applying Bitrate Knowledge in Moonlight App
 
 When using Moonlight as your game streaming client, it auto-recommends a bitrate for you to stream at. Most of the time
 this is pretty accurate for lower resolutions, however depending on your hardware's capabilities you might be able to
@@ -60,7 +60,7 @@ The tools here enable you to know whether you can actually stream to where you a
 encoder hardware limited, or somewhere in-between. It's easier to know if you can stream games to your phone while on
 cellular data, and know what resolution & framerate to set your stream to given that you are bitrate limited.
 
-### Streaming with OBS Studio
+# Streaming with OBS Studio
 
 For the most part, if the encoder that you're interested in using to stream with is supported in OBS Studio, you'll be
 able to apply the settings identified that product the highest FPS or highest quality of a stream at a given bitrate
