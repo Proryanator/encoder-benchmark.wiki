@@ -45,7 +45,7 @@ video content, with and without the use of `n_subsample`.
 Higher values than 5, at least for the 30 second video inputs began to show >= 2 score point differences and provided no
 performance benefit.
 
-### Source input files
+## Source input files
 
 All source files for this tool are captured with OBS Studio as `yuv4` raw video with `4:2:0` chroma subsampling, at
 specific resolutions/frame rates.
