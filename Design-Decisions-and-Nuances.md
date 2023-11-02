@@ -1,3 +1,5 @@
+Some design decisions about how the tools work were made. Some of those design decisions will be discussed here, among nuances about how the tools work.
+
 ## Skipping Duplicate Scoring Permutations
 
 By default, the benchmark will detect if encoder settings produce the same vmaf score as previously calculated ones.
