@@ -74,29 +74,4 @@ For results like these, it's recommended to try using different hardware/encodin
 closer to the average. Or, just know that you might see some hard dips in FPS and consider not game streaming at all for
 a better experience.
 
-### Source input files
-
-All source files for this tool are captured with OBS Studio as `yuv4` raw video with `4:2:0` chroma subsampling, at
-specific resolutions/frame rates.
-Raw video at this chroma subsample is the closest you can get to simulating encoding a game that you're playing in
-real-time, much like you would
-when streaming to Twitch/Youtube. Any higher chroma subsample will produce lower scoring/performing results.
-
-Input source files are real gameplay captures. The two recorded FPS rates is 60 and 120, however the benchmark tool can
-encode at much higher rates if your hardware can support that.
-
-You can make your own conclusions about > 120fps or < 60fps bitrates that you'll need, since it's typically a linear
-relationship. For example:
-
-```text
-// these have been calculated as what you'd need for visually lossless quality
-// notice how the 120fps requires twice the bitrate
-720@60  H264 -> 10Mb/s
-720@120 H264 -> 20Mb/s
-
-// with this in mind, you can guess that lower fps, and higher fps, will have a bitrate that scales accordingly:
-720@30  H264 -> 5Mb/s    (30fps is half the bitrate needed than 60 fps)
-720@240 H264 -> 40Mb/s   (240fps is twice the bitrate needed than 120fps)
-```
-
 ---
