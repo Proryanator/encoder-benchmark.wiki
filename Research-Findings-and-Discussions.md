@@ -3,17 +3,6 @@ not be obvious to why some conclusions were drawn. This section is also for you 
 nitty-gritty details of video encoding, from SSD i/o read speed limitations, framerate statistics, and some design
 decisions of the tool made by the author during development.
 
-### Streaming Host & Client Software Suggestions
-
-The author suggests using the following tools:
-
-- *Moonlight* - an open-source game streaming client that provides insane low-latency streaming, with a very helpful
-  stats overlay
-- *Sunshine*  - an open-source version of GeForce Experience with encoder setting customization
-
-They will be referenced throughout the README in various examples, and can be downloaded
-from <a href='https://moonlight-stream.org/'>here</a>.
-
 ### SSD Read Speed Requirements
 
 Here's the sequential read speeds you'll need to benchmark specific resoultion & fps combos. If your SSD is not fast
