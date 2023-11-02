@@ -1,6 +1,17 @@
 This section details out how to use knowledge you've gained from this tool in software like Sunshine, Moonlight, OBS
 Studio, and many more.
 
+# Streaming Host & Client Software Suggestions
+
+The author suggests using the following tools:
+
+- *Moonlight* - an open-source game streaming client that provides insane low-latency streaming, with a very helpful
+  stats overlay
+- *Sunshine*  - an open-source version of GeForce Experience with encoder setting customization
+
+They will be referenced throughout the README in various examples, and can be downloaded
+from <a href='https://moonlight-stream.org/'>here</a>.
+
 # Updating Encoder Settings in Sunshine
 
 We'll first be discussing how to change encoder settings in Sunshine. Bitrate settings will not be something you can set
