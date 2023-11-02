@@ -99,29 +99,4 @@ relationship. For example:
 720@240 H264 -> 40Mb/s   (240fps is twice the bitrate needed than 120fps)
 ```
 
-### Why results from one machine might not apply to another
-
-It can be difficult to determine <i>what</i> specific encoder settings would work best on your system without a lot of
-trial and error. A few of the factors that can affect this:
-
-- GPU's encoder generation/hardware
-- overall system's performance (combination of motherboard, CPU, and other factors such as storage/RAM)
-- driver versions being used to encode the video files
-
-With this in mind, you may find that what works really well on your system, may not work the same on another's (even
-with the same GPU hardware). This is why it's important to run the benchmark on your own system for specific
-settings/capabilities of your entire setup.
-
-### Higher bitrate always increases vmaf score
-
-This is expected. By convention, using a low encoder preset/tune combination but allowing more data to be sent per
-second, will mean a higher quality stream.
-
-This tool will help you find at what bitrate you reach your max achievable quality at given encoder settings, but if you
-can afford it you can always increase the bitrate above that (with diminishing quality returns). This is almost always
-the case with at-home game streaming where you're less bandwidth limited.
-
-Game streaming <i>outside your network</i> or over cellular is where you'll truly become bandwidth limited and where
-this tool can be useful.
-
 ---
