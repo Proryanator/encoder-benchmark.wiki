@@ -1,4 +1,4 @@
-### Why results from one machine might not apply to another
+## Why results from one machine might not apply to another
 
 It can be difficult to determine <i>what</i> specific encoder settings would work best on your system without a lot of
 trial and error. A few of the factors that can affect this:
@@ -11,7 +11,7 @@ With this in mind, you may find that what works really well on your system, may 
 with the same GPU hardware). This is why it's important to run the benchmark on your own system for specific
 settings/capabilities of your entire setup.
 
-### Higher bitrate always increases vmaf score
+## Higher bitrate always increases vmaf score
 
 This is expected. By convention, using a low encoder preset/tune combination but allowing more data to be sent per
 second, will mean a higher quality stream.
@@ -23,7 +23,7 @@ the case with at-home game streaming where you're less bandwidth limited.
 Game streaming <i>outside your network</i> or over cellular is where you'll truly become bandwidth limited and where
 this tool can be useful.
 
-### Disclaimers
+## Disclaimers
 
 - It is possible that when you go to apply these settings in OBS Studio, or Sunshine's game stream hosting software,
   that the encoder/ffmpeg version being used there may perform different, i.e. most likely worse than this benchmarking
